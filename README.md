@@ -121,11 +121,20 @@ class MAKRaiaan:
 <!--                        GITHUB STATS                           -->
 <!-- ============================================================= -->
 
+
+
 <div align="center">
   <img src="https://img.shields.io/badge/%F0%9F%93%8A%20GITHUB%20STATS-211e1b?style=for-the-badge&labelColor=211e1b" alt="GitHub Stats"/>
 </div>
 
 <br/>
+
+
+<p align="center">
+  <a href="https://github.com/mak-raiaan">
+    <img src="https://github-stats-extended.vercel.app/api?username=mak-raiaan&show_icons=true&include_all_commits=true&theme=shadow_red" alt="GitHub Stats">
+  </a>
+</p>
 
 <div align="center">
   <a href="https://github.com/mak-raiaan?tab=followers"><img src="https://img.shields.io/github/followers/mak-raiaan?style=for-the-badge&logo=github&logoColor=EB5454&labelColor=211e1b&color=EB5454&label=FOLLOWERS"/></a>
