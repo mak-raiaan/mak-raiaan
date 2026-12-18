@@ -143,9 +143,7 @@ class MAKRaiaan:
 
 <br/>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mak-raiaan&bg_color=000000&color=EB5454&line=EB5454&point=FFFFFF&area=true&area_color=EB5454&hide_border=true&custom_title=Contribution%20Graph"/>
-</div>
+
 
 <!--
   OPTIONAL: rich stats card + streak + language breakdown.
