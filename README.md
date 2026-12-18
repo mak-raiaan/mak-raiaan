@@ -187,8 +187,6 @@ class MAKRaiaan:
 <div align="center">
   <a href="https://twitter.com/raiaan31mak"><img src="https://img.shields.io/badge/Twitter-211e1b?style=for-the-badge&logo=x&logoColor=EB5454"/></a>
   <a href="https://linkedin.com/in/makraiaan"><img src="https://img.shields.io/badge/LinkedIn-211e1b?style=for-the-badge&logo=linkedin&logoColor=EB5454"/></a>
-  <a href="https://fb.com/makraiaan31"><img src="https://img.shields.io/badge/Facebook-211e1b?style=for-the-badge&logo=facebook&logoColor=EB5454"/></a>
-  <a href="https://instagram.com/mr_schrute__"><img src="https://img.shields.io/badge/Instagram-211e1b?style=for-the-badge&logo=instagram&logoColor=EB5454"/></a>
   <a href="mailto:m.raiaan.cs@gmail.com"><img src="https://img.shields.io/badge/Email-m.raiaan.cs@gmail.com-211e1b?style=for-the-badge&logo=gmail&logoColor=EB5454"/></a>
 </div>
 
