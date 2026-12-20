@@ -15,7 +15,9 @@
   PhD candidate at Monash University, Melbourne, Australia
 </p>
 
-
+<p align="center">
+  <img src="./assets/bee-flight.svg" width="560" alt="A camera tracks a honeybee between two flowers">
+</p>
 
 <!-- Cards are refreshed by .github/workflows/update-profile.yml. -->
 <p align="center">
@@ -51,7 +53,6 @@ class MAKRaiaan:
 ```
 
 </details>
-
 
 <p align="center">
   Open to research collaborations, open source projects and technical discussions.<br>
