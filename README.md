@@ -16,15 +16,6 @@
 </p>
 
 
-<!-- Google Scholar snapshot from https://mak-raiaan.github.io/ in December 2026. -->
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=Gg4yXLoAAAAJ&amp;hl=en">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/scholar-small.svg">
-      <img src="./assets/scholar-ticket.svg" width="100%" alt="Google Scholar in December 2026 · 3,051 citations · h-index 15 · i10-index 17">
-    </picture>
-  </a>
-</p>
 
 <!-- Cards are refreshed by .github/workflows/update-profile.yml. -->
 <p align="center">
@@ -61,12 +52,6 @@ class MAKRaiaan:
 
 </details>
 
-<p align="center">
-  <img src="./assets/projects.svg" alt="Selected projects"><br>
-  <a href="https://github.com/malikaratnayake/PolliTwin">PolliTwin</a> &nbsp; ✦ &nbsp;
-  <a href="https://github.com/mak-raiaan/RetNet-10">RetNet-10</a> &nbsp; ✦ &nbsp;
-  <a href="https://github.com/mak-raiaan/MLGuide">MLGuide</a>
-</p>
 
 <p align="center">
   Open to research collaborations, open source projects and technical discussions.<br>
