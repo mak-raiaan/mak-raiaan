@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="123" viewBox="0 0 900 123" role="img" aria-label="Google Scholar • December 2026 • 3,051 citations • h-index 15 • i10-index 17">
+<title>Google Scholar • December 2026 • 3,051 citations • h-index 15 • i10-index 17</title>
+<style>
+.sans,.bold{font-family:Arial,Helvetica,sans-serif}
+.mono,.fixed{font-family:"Courier New",monospace}
+.serif,.title{font-family:"Times New Roman","Liberation Serif",Times,serif;font-weight:bold}
+.title{font-style:italic}
+.hand{font-family:Caveat,cursive;font-weight:bold}
+.bold,.fixed{font-weight:bold}
+</style>
+<defs>
+ <pattern id="halftone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-27)"><circle cx="2.5" cy="2.5" r="1.25" fill="#4c2178" opacity=".25"/></pattern>
+ <clipPath id="pass"><path d="M9 1H784a8 8 0 0 0 16 0H890Q899 1 899 10V53.5a8 8 0 0 0 0 16V113Q899 122 890 122H800a8 8 0 0 0-16 0H10Q1 122 1 113V69.5a8 8 0 0 0 0-16V10Q1 1 9 1Z"/></clipPath>
+ </defs>
+ <path d="M9 1H784a8 8 0 0 0 16 0H890Q899 1 899 10V53.5a8 8 0 0 0 0 16V113Q899 122 890 122H800a8 8 0 0 0-16 0H10Q1 122 1 113V69.5a8 8 0 0 0 0-16V10Q1 1 9 1Z" fill="#dcc4ff" stroke="#7c6399" stroke-width="1.5"/>
+ <g clip-path="url(#pass)">
+ <path d="M0 0h150L0 83ZM0 105L110 123H0ZM657 123L792 49v74Z" fill="url(#halftone)"/>
+ <path d="M792 0h120v123h-120Z" fill="#c39cf7"/>
+ <path d="M792 10V113" stroke="#523b6c" stroke-width="1.5" stroke-dasharray="4 5"/>
+ </g>
+<rect x="820" y="17" width="3" height="89" fill="#211927"/>
+<rect x="826" y="17" width="4" height="89" fill="#211927"/>
+<rect x="833" y="17" width="3" height="89" fill="#211927"/>
+<rect x="838" y="17" width="3" height="89" fill="#211927"/>
+<rect x="843" y="17" width="2" height="89" fill="#211927"/>
+<rect x="847" y="17" width="4" height="89" fill="#211927"/>
+<rect x="854" y="17" width="1" height="89" fill="#211927"/>
+<rect x="857" y="17" width="2" height="89" fill="#211927"/>
+<rect x="860" y="17" width="2" height="89" fill="#211927"/>
+<rect x="863" y="17" width="4" height="89" fill="#211927"/>
+<rect x="870" y="17" width="3" height="89" fill="#211927"/>
+<g transform="translate(48 58) scale(1.08) rotate(12)" stroke="#211927" fill="none" stroke-width="2.15" stroke-linecap="round"><path d="M-1-25Q-3-9 4 25M-20-10L21 8M-19 11Q1-4 19-12M-12 19L11-19M-21 1L22-1M-9-14L11 15"/></g>
+<path d="M-18 0Q-2-1 0-23Q2-1 18 0Q2 1 0 23Q-2 1-18 0Z" fill="#211927" transform="translate(71 78)scale(0.36)"/>
+<text x="90" y="58" class="title" font-size="28" fill="#211927" text-anchor="start" textLength="181" lengthAdjust="spacingAndGlyphs">Google Scholar</text>
+<text x="92" y="85" class="fixed" font-size="15" fill="#563774" text-anchor="start" letter-spacing="2.7">DEC 2026</text>
+<path d="M299 18V105" stroke="#9473b5" stroke-dasharray="3 4"/>
+<text x="397" y="65" class="serif" font-size="41" fill="#211927" text-anchor="middle" >3,051</text>
+<text x="397" y="92" class="sans" font-size="17" fill="#211927" text-anchor="middle" >Citations</text>
+<text x="553" y="65" class="serif" font-size="41" fill="#211927" text-anchor="middle" >15</text>
+<text x="553" y="92" class="sans" font-size="17" fill="#211927" text-anchor="middle" >h-index</text>
+<text x="700" y="65" class="serif" font-size="41" fill="#211927" text-anchor="middle" >17</text>
+<text x="700" y="92" class="sans" font-size="17" fill="#211927" text-anchor="middle" >i10-index</text>
+</svg>
