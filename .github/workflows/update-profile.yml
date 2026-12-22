@@ -1,5 +1,4 @@
-# Replace .github/workflows/update-profile.yml in mak-raiaan/mak-raiaan on main.
-# Both cards are generated here. The old .github/scripts/profile.mjs is unused.
+
 name: Refresh GitHub stats
 
 on:
@@ -8,7 +7,6 @@ on:
     paths:
       - ".github/workflows/update-profile.yml"
   schedule:
-    # Check twice an hour, including shortly after midnight in Melbourne.
     - cron: "7,37 * * * *"
       timezone: "Australia/Melbourne"
 
@@ -36,7 +34,7 @@ jobs:
         run: |
           node --input-type=module <<'NODE'
           // Node 20+. No npm packages or third-party card services required.
-          import { appendFile, mkdir, readFile, writeFile } from "node:fs/promises";
+          import { appendFile, mkdir, writeFile } from "node:fs/promises";
 
           const handle = "mak-raiaan";
           const zone = "Australia/Melbourne";
@@ -302,33 +300,19 @@ jobs:
             return parts.join("\n");
           }
 
-          // A new local day always publishes. On the same day, avoid a new bot
-          // commit for the minute alone. Manual runs and workflow edits force a refresh.
+          // Every run publishes, so the card always shows the time of the latest run.
           const stats = await collect();
           const cards = [
             ["assets/github.svg", render(stats)],
             ["assets/github-small.svg", render(stats, true)]
           ];
-          const withoutClock = svg => svg.replace(/\b\d{2}:\d{2}(?= (?:AEST|AEDT)\b)/g, "");
-          let publish = process.env.GITHUB_EVENT_NAME !== "schedule";
-          if (!publish) {
-            for (const [path,svg] of cards) {
-              const old = await readFile(path, "utf8").catch(err => {
-                if (err.code === "ENOENT") return "";
-                throw err;
-              });
-              if (withoutClock(old) !== withoutClock(svg)) publish = true;
-            }
-          }
-          if (publish) {
-            await mkdir("assets", { recursive: true });
-            for (const [path,svg] of cards) await writeFile(path, svg);
-          }
+          await mkdir("assets", { recursive: true });
+          for (const [path,svg] of cards) await writeFile(path, svg);
           const prLink = q => "https://github.com/search?type=pullrequests&q="+encodeURIComponent(q);
           const summary = [
             "### GitHub stats · "+handle,
             "Checked "+stats.asOf+" at "+stats.clock+" in Melbourne.",
-            publish ? "Rendered both sizes." : "No change in stats or date. Kept the last update time.",
+            "Rendered both sizes.",
             "[Followers](https://github.com/"+handle+"?tab=followers) **"+stats.followers+"** · "+
             "[Public PRs authored]("+prLink(sentQuery)+") **"+stats.authored+"** · "+
             "[Public PRs received]("+prLink(receivedQuery)+") **"+stats.received+"**"
